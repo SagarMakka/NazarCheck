@@ -1,0 +1,64 @@
+PASS  Bundled snapshot counts
+PASS  Known parental-control child ID is a review flag
+PASS  Parent app alone is not a critical finding
+PASS  NoviSpy ID is checked on system packages
+PASS  Known SHA-256 signing fingerprint independent of label
+PASS  Known SHA-1 signing fingerprint independent of package
+PASS  Missing launcher alone is not a spyware flag
+PASS  Visible camera application does not trigger by permission alone
+PASS  Unlisted app with microphone, network and no launcher
+PASS  Unknown accessibility, SMS and network combination
+PASS  Ungranted permission stays separate
+PASS  System components are not flagged for missing launcher
+PASS  Disabled package is not treated as a concealed active app
+PASS  Grant change updates comparison fingerprint
+PASS  Reinstall changes identity
+PASS  Label control characters removed
+PASS  Host case folding, deduplication and package checks
+PASS  Host substrings do not trigger
+PASS  Bug report ZIP stream
+PASS  Binary input rejected
+PASS  Mrecorder catalogue coverage
+PASS  Mrecorder ID with unrelated label
+PASS  Mrecorder ID with unrelated label
+PASS  Mrecorder ID with unrelated label
+PASS  Mrecorder ID with unrelated label
+PASS  Mrecorder signer with changed package
+PASS  Mrecorder signer with changed package
+PASS  Mrecorder imported host 28
+PASS  Mrecorder imported host 29
+PASS  Mrecorder imported host 30
+PASS  Mrecorder imported host 31
+PASS  Mrecorder imported host 32
+PASS  Mrecorder imported host 33
+PASS  Mrecorder imported host 34
+PASS  Mrecorder imported host 35
+PASS  Mrecorder imported host 36
+PASS  Mrecorder imported host 37
+PASS  Mrecorder imported host 38
+PASS  Mrecorder imported host 39
+PASS  Mrecorder imported host 40
+PASS  Mrecorder imported host 41
+PASS  Ordinary grants do not flag com.openai.chatgpt
+PASS  Independent access signals still apply to com.openai.chatgpt
+PASS  Ordinary grants do not flag in.amazon.mShop.android.shopping
+PASS  Independent access signals still apply to in.amazon.mShop.android.shopping
+PASS  Ordinary grants do not flag com.msf.angelmobile
+PASS  Independent access signals still apply to com.msf.angelmobile
+PASS  Ordinary grants do not flag com.whatsapp
+PASS  Independent access signals still apply to com.whatsapp
+PASS  Ordinary grants do not flag bank.example
+PASS  Independent access signals still apply to bank.example
+PASS  Ordinary grants do not flag com.google.android.apps.maps
+PASS  Independent access signals still apply to com.google.android.apps.maps
+PASS  Ordinary grants do not flag test.visible
+PASS  Independent access signals still apply to test.visible
+PASS  Vault separated from monitoring alerts
+PASS  Ordinary audio tool is not a vault by name
+PASS  Name alone is not an indicator
+PASS  Child app with relevant access
+PASS  Parent role stays distinct
+PASS  Remote support is informational
+PASS  A single notification reader stays under special access
+PASS  Hidden active notification reader remains a priority
+63 checks passed

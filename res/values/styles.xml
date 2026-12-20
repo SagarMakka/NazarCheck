@@ -1,0 +1,15 @@
+<resources>
+<style name="Theme" parent="android:style/Theme.Material.NoActionBar">
+ <item name="android:fontFamily">sans</item>
+ <item name="android:windowLightStatusBar">false</item>
+ <item name="android:windowLightNavigationBar">false</item>
+ <item name="android:statusBarColor">#090C14</item>
+ <item name="android:navigationBarColor">#101521</item>
+ <item name="android:colorAccent">#C4FA63</item>
+ <item name="android:windowBackground">#090C14</item>
+ <item name="android:alertDialogTheme">@style/Popup</item>
+</style>
+<style name="Popup" parent="android:style/Theme.Material.Dialog.Alert">
+ <item name="android:colorAccent">#C4FA63</item>
+</style>
+</resources>

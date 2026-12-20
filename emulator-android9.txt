@@ -1,0 +1,18 @@
+Performing Streamed Install
+Success
+INSTRUMENTATION_STATUS: result=Launched
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: result=Scanned 89 other apps visible in this profile. 0 incomplete app checks. Private spaces, other profiles and system exploits may be missed.
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: result=No-icon test package read with installer Unavailable and signer
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: result=Details opened
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: result=Protection opened
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: result=Catalogue opened and back returned
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_STATUS: result=Synthetic grouping verified for Priority, Monitoring, Vaults and ordinary permissions
+INSTRUMENTATION_STATUS_CODE: 1
+INSTRUMENTATION_RESULT: outcome=PASS
+INSTRUMENTATION_CODE: -1
